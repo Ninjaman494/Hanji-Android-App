@@ -11,7 +11,7 @@ buildscript {
         classpath 'com.google.gms:google-services:4.3.3'
         classpath 'com.apollographql.apollo:apollo-gradle-plugin:2.5.11'
         classpath 'org.jacoco:org.jacoco.core:0.8.2'
-        classpath 'com.google.firebase:firebase-crashlytics-gradle:2.3.0'
+        classpath 'com.google.firebase:firebase-crashlytics-gradle:3.0.8'
 
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
